@@ -1,0 +1,5 @@
+services:
+  dateflow:
+    build: .
+    ports:
+      - "3000:3000"
